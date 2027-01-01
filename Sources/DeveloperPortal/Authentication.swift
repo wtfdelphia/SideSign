@@ -306,7 +306,7 @@ public extension DeveloperPortal {
 
     private func resolvedSerialNumber(from anisetteData: AnisetteData) -> String {
         let trimmed = anisetteData.serialNumber.trimmingCharacters(in: .whitespacesAndNewlines)
-        return (trimmed.isEmpty || trimmed == "0") ? Constants.GrandSlam.fallbackSerialNumber : trimmed
+        return (trimmed.isEmpty || trimmed == "0" || trimmed == "C02000000000") ? Constants.GrandSlam.fallbackSerialNumber : trimmed
     }
 
     private func resolvedClientInfo(from anisetteData: AnisetteData) -> String {

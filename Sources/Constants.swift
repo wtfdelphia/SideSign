@@ -17,7 +17,7 @@ public enum Constants {
         public static let authApp              = "com.apple.gs.xcode.auth"
         public static let clientAppName        = "Xcode"
         public static let clientBundleID       = "com.apple.dt.Xcode"
-        public static let fallbackSerialNumber = "C02000000000"
+        public static let fallbackSerialNumber = "C02000010000"
         public static let userAgent            = "AuthKit/1 (Macintosh; OS X 26.6) (com.apple.dt.Xcode/26.0)"
     }
 
